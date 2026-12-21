@@ -3,7 +3,7 @@
 
 package:
   name: r-bdrc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7ed8512429e7dae82e2c088ddee5fd32f4fac52ff4a7bdd318df509f7b102d8b
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
